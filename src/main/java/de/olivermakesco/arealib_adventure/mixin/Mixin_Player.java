@@ -21,7 +21,7 @@ public class Mixin_Player {
         var areas = AreaLibAdventure.getAreasFor(level);
 
         for (var area : areas) {
-            if (area.has(AreaLibAdventure.ADVENTURE_INTERACTION)) {
+            if (area.has(AreaLibAdventure.ADVENTURE_INTERACTION) && area.contains(level, blockPos.getCenter())) {
                 cir.setReturnValue(true);
                 return;
             }
