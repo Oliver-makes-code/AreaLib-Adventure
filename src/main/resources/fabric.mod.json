@@ -20,7 +20,7 @@
 		]
 	},
 	"mixins": [
-		"arealib_adventure.mixins.json",
+		"arealib_adventure.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.17.2",
@@ -28,5 +28,5 @@
 		"java": ">=21",
 		"fabric-api": "*",
 		"area_lib": "*"
-	},
+	}
 }
