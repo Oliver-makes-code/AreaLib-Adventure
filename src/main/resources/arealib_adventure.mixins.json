@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "de.olivermakesco.arealib_adventure.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"Mixin_Player"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

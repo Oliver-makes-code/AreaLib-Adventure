@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "arealib_adventure",
+	"version": "${version}",
+	"name": "AreaLib Adventure",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Octal"
+	],
+	"contact": {
+		"homepage": "https://olivermakesco.de/",
+		"sources": "https://github.com/Oliver-makes-code/AreaLib-Adventure"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/arealib_adventure/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+          "de.olivermakesco.arealib_adventure.AreaLibAdventure"
+		]
+	},
+	"mixins": [
+		"arealib_adventure.mixins.json",
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"area_lib": "*"
+	},
+}
