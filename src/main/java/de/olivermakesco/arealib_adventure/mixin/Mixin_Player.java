@@ -22,7 +22,7 @@ public class Mixin_Player {
 
         for (var area : areas) {
             if (area.has(AreaLibAdventure.ADVENTURE_INTERACTION) && area.contains(level, blockPos.getCenter())) {
-                cir.setReturnValue(true);
+                cir.setReturnValue(false);
                 return;
             }
         }
